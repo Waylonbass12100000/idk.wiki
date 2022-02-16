@@ -1,0 +1,1 @@
+Hi I am walon bass I will tell u a story about me right now I am 9 I was crying because of abuse 😢 because is a hit him I will ba in trouble but when he hit me it was ok bye
